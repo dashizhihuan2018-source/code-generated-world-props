@@ -1,0 +1,1408 @@
+[
+  {
+    "number": "PJ0001",
+    "id": "props-proc-hz-tea-tray",
+    "name": "龙井摊青竹匾",
+    "author": "代码生成世界 contributors",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/LICENSE",
+    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/tree/main/generators/hangzhou/props",
+    "origin": "generated"
+  },
+  {
+    "number": "PJ0002",
+    "id": "props-proc-hz-tea-wok",
+    "name": "龙井手工炒茶锅",
+    "author": "代码生成世界 contributors",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/LICENSE",
+    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/tree/main/generators/hangzhou/props",
+    "origin": "generated"
+  },
+  {
+    "number": "PJ0003",
+    "id": "props-proc-hz-umbrella-frame",
+    "name": "余杭纸伞穿线架",
+    "author": "代码生成世界 contributors",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/LICENSE",
+    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/tree/main/generators/hangzhou/props",
+    "origin": "generated"
+  },
+  {
+    "number": "PJ0004",
+    "id": "props-proc-hz-tea-stall",
+    "name": "春茶市集试饮摊",
+    "author": "代码生成世界 contributors",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/LICENSE",
+    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/tree/main/generators/hangzhou/props",
+    "origin": "generated"
+  },
+  {
+    "number": "PJ0005",
+    "id": "props-proc-hz-cargo-scale",
+    "name": "桥西货栈吊盘杆秤",
+    "author": "代码生成世界 contributors",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/LICENSE",
+    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/tree/main/generators/hangzhou/props",
+    "origin": "generated"
+  },
+  {
+    "number": "PJ0006",
+    "id": "props-proc-hz-mooring-ring",
+    "name": "石驳岸系船环",
+    "author": "代码生成世界 contributors",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/LICENSE",
+    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/tree/main/generators/hangzhou/props",
+    "origin": "generated"
+  },
+  {
+    "number": "PJ0007",
+    "id": "props-proc-hz-water-staff",
+    "name": "拱宸桥水位标尺",
+    "author": "代码生成世界 contributors",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/LICENSE",
+    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/tree/main/generators/hangzhou/props",
+    "origin": "generated"
+  },
+  {
+    "number": "PJ0008",
+    "id": "props-proc-hz-garden-seat",
+    "name": "西湖石墩木面坐凳",
+    "author": "代码生成世界 contributors",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/LICENSE",
+    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/tree/main/generators/hangzhou/props",
+    "origin": "generated"
+  },
+  {
+    "number": "PJ0009",
+    "id": "props-proc-hz-paper-fan",
+    "name": "杭州黑纸折扇",
+    "author": "代码生成世界 contributors",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/LICENSE",
+    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/tree/main/generators/hangzhou/props",
+    "origin": "generated"
+  },
+  {
+    "number": "PJ0010",
+    "id": "props-proc-hz-lotus-urn",
+    "name": "西湖展荷青釉缸",
+    "author": "代码生成世界 contributors",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/LICENSE",
+    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/tree/main/generators/hangzhou/props",
+    "origin": "generated"
+  },
+  {
+    "number": "PJ0011",
+    "id": "props-hq-harbor-light",
+    "name": "码头棱镜灯",
+    "author": "代码生成世界 contributors",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/LICENSE",
+    "url": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/d0c161c7064398e93da87be9d5162b85dd512b07/source-props-fadcb28b942209d7a975.zip",
+    "origin": "generated"
+  },
+  {
+    "number": "PJ0012",
+    "id": "props-hq-rusted-wheel-rim-01",
+    "name": "修车摊锈蚀钢轮辋",
+    "author": "John Hutcheson",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "url": "https://polyhaven.com/a/rusted_wheel_rim_01",
+    "origin": "collected"
+  },
+  {
+    "number": "PJ0013",
+    "id": "props-hq-vintage-video-camera",
+    "name": "旧货摊便携电影摄影机",
+    "author": "James Ray Cock, Jenelle van Heerden",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "url": "https://polyhaven.com/a/vintage_video_camera",
+    "origin": "collected"
+  },
+  {
+    "number": "PJ0014",
+    "id": "props-hq-bus-stop-shelter",
+    "name": "玻璃公交候车亭",
+    "author": "Grab3D",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "url": "https://grab3d.com/models/city/bus-stop-shelter/",
+    "origin": "collected"
+  },
+  {
+    "number": "PJ0015",
+    "id": "props-hq-modular-street-seating",
+    "name": "钢木步道长椅",
+    "author": "Stuart Attenborrow",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "url": "https://polyhaven.com/a/modular_street_seating",
+    "origin": "collected"
+  },
+  {
+    "number": "PJ0016",
+    "id": "props-hq-street-lamp-01",
+    "name": "玻璃罩街灯",
+    "author": "Josh Dean",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "url": "https://polyhaven.com/a/street_lamp_01",
+    "origin": "collected"
+  },
+  {
+    "number": "PJ0017",
+    "id": "props-hq-fire-hydrant",
+    "name": "旧漆铸铁消防栓",
+    "author": "Gonçalo Felício",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "url": "https://polyhaven.com/a/fire_hydrant",
+    "origin": "collected"
+  },
+  {
+    "number": "PJ0018",
+    "id": "props-hq-concrete-road-barrier",
+    "name": "混凝土道路隔离墩",
+    "author": "Amal Kumar",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "url": "https://polyhaven.com/a/concrete_road_barrier",
+    "origin": "collected"
+  },
+  {
+    "number": "PJ0019",
+    "id": "props-hq-korean-public-payphone-01",
+    "name": "壁挂公共电话",
+    "author": "UM JOORIN",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "url": "https://polyhaven.com/a/korean_public_payphone_01",
+    "origin": "collected"
+  },
+  {
+    "number": "PJ0020",
+    "id": "props-hq-metal-trash-can",
+    "name": "带盖锈蚀金属垃圾桶",
+    "author": "GurJas Studios",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "url": "https://polyhaven.com/a/metal_trash_can",
+    "origin": "collected"
+  },
+  {
+    "number": "PJ0021",
+    "id": "props-hq-water-manhole-cover",
+    "name": "铸铁给水井盖",
+    "author": "Raunox",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "url": "https://polyhaven.com/a/water_manhole_cover",
+    "origin": "collected"
+  },
+  {
+    "number": "PJ0022",
+    "id": "props-hq-utility-box-01",
+    "name": "街边公用设备箱",
+    "author": "James Ray Cock",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "url": "https://polyhaven.com/a/utility_box_01",
+    "origin": "collected"
+  },
+  {
+    "number": "PJ0023",
+    "id": "props-hq-planter-box-01",
+    "name": "风化木花箱",
+    "author": "James Ray Cock",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "url": "https://polyhaven.com/a/planter_box_01",
+    "origin": "collected"
+  },
+  {
+    "number": "PJ0024",
+    "id": "props-hq-standing-chalkboard-01",
+    "name": "店前立式黑板",
+    "author": "ParzivalCG",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "url": "https://polyhaven.com/a/standing_chalkboard_01",
+    "origin": "collected"
+  },
+  {
+    "number": "PJ0025",
+    "id": "props-proc-drinking-fountain",
+    "name": "公园按压式饮水台",
+    "author": "代码生成世界 contributors",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/LICENSE",
+    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/1578459ed6f0c947ff7f90849e66dcbdbbd4b1a5/source-props-3c4c25a20fb386bc001c.zip",
+    "origin": "generated"
+  },
+  {
+    "number": "PJ0026",
+    "id": "props-proc-pillar-postbox",
+    "name": "铸铁柱式邮筒",
+    "author": "代码生成世界 contributors",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/LICENSE",
+    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/1578459ed6f0c947ff7f90849e66dcbdbbd4b1a5/source-props-3c4c25a20fb386bc001c.zip",
+    "origin": "generated"
+  },
+  {
+    "number": "PJ0027",
+    "id": "props-proc-cycle-service",
+    "name": "公共自行车维修站",
+    "author": "代码生成世界 contributors",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/LICENSE",
+    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/1578459ed6f0c947ff7f90849e66dcbdbbd4b1a5/source-props-3c4c25a20fb386bc001c.zip",
+    "origin": "generated"
+  },
+  {
+    "number": "PJ0028",
+    "id": "props-proc-pier-viewer",
+    "name": "滨水观景双筒镜",
+    "author": "代码生成世界 contributors",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/LICENSE",
+    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/1578459ed6f0c947ff7f90849e66dcbdbbd4b1a5/source-props-3c4c25a20fb386bc001c.zip",
+    "origin": "generated"
+  },
+  {
+    "number": "PJ0029",
+    "id": "props-proc-flower-trolley",
+    "name": "花市辐条手推车",
+    "author": "代码生成世界 contributors",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/LICENSE",
+    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/d0c161c7064398e93da87be9d5162b85dd512b07/source-props-431fd1e3b052586539cd.zip",
+    "origin": "generated"
+  },
+  {
+    "number": "PJ0030",
+    "id": "props-proc-fingerpost",
+    "name": "滨河步道指路牌",
+    "author": "代码生成世界 contributors",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/LICENSE",
+    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/d0c161c7064398e93da87be9d5162b85dd512b07/source-props-431fd1e3b052586539cd.zip",
+    "origin": "generated"
+  },
+  {
+    "number": "PJ0031",
+    "id": "props-proc-tree-grille",
+    "name": "分瓣铸铁路树篦",
+    "author": "代码生成世界 contributors",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/LICENSE",
+    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/d0c161c7064398e93da87be9d5162b85dd512b07/source-props-431fd1e3b052586539cd.zip",
+    "origin": "generated"
+  },
+  {
+    "number": "PJ0032",
+    "id": "props-proc-quay-cleat",
+    "name": "码头木基系缆桩",
+    "author": "代码生成世界 contributors",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/LICENSE",
+    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/d0c161c7064398e93da87be9d5162b85dd512b07/source-props-431fd1e3b052586539cd.zip",
+    "origin": "generated"
+  },
+  {
+    "number": "PJ0033",
+    "id": "props-proc-shop-awning",
+    "name": "曲臂条纹商铺雨篷",
+    "author": "代码生成世界 contributors",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/LICENSE",
+    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/d0c161c7064398e93da87be9d5162b85dd512b07/source-props-431fd1e3b052586539cd.zip",
+    "origin": "generated"
+  },
+  {
+    "number": "PJ0034",
+    "id": "props-v4-hand-truck",
+    "name": "货栈双轮手推车",
+    "author": "Mutanzom3D",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "url": "https://polyhaven.com/a/hand_truck",
+    "origin": "collected"
+  },
+  {
+    "number": "PJ0035",
+    "id": "props-v4-watering-can-metal-01",
+    "name": "长嘴金属洒水壶",
+    "author": "Charles Nderitu",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "url": "https://polyhaven.com/a/watering_can_metal_01",
+    "origin": "collected"
+  },
+  {
+    "number": "PJ0036",
+    "id": "props-v4-tea-set-01",
+    "name": "茶馆壶盏组",
+    "author": "James Ray Cock、Rico Cilliers、Jurita Burger",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "url": "https://polyhaven.com/a/tea_set_01",
+    "sources": [
+      {
+        "label": "原作与模型作者",
+        "url": "https://polyhaven.com/a/tea_set_01"
+      },
+      {
+        "label": "杭州场景依据",
+        "url": "https://www.hzxcw.gov.cn/content_16465.html"
+      }
+    ],
+    "origin": "derived"
+  },
+  {
+    "number": "PJ0037",
+    "id": "props-v4-chinese-screen-panels",
+    "name": "格心折屏",
+    "author": "Kirill Sannikov",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "url": "https://polyhaven.com/a/chinese_screen_panels",
+    "origin": "collected"
+  },
+  {
+    "number": "PJ0038",
+    "id": "props-v4-garden-hose-wall-mounted-01",
+    "name": "壁挂盘管水喉",
+    "author": "Kuutti Siitonen",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "url": "https://polyhaven.com/a/garden_hose_wall_mounted_01",
+    "origin": "collected"
+  },
+  {
+    "number": "PJ0039",
+    "id": "props-v4-seeding-tray-01",
+    "name": "花苗育苗盘",
+    "author": "Satyaki Mandal",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "url": "https://polyhaven.com/a/seeding_tray_01",
+    "origin": "collected"
+  },
+  {
+    "number": "PJ0040",
+    "id": "props-v4-wicker-basket-01",
+    "name": "藤编收货篮",
+    "author": "Kuutti Siitonen",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "url": "https://polyhaven.com/a/wicker_basket_01",
+    "origin": "collected"
+  },
+  {
+    "number": "PJ0041",
+    "id": "props-v4-chinese-armchair",
+    "name": "中式木扶手椅",
+    "author": "Kirill Sannikov",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "url": "https://polyhaven.com/a/chinese_armchair",
+    "origin": "collected"
+  },
+  {
+    "number": "PJ0042",
+    "id": "props-v4-chinese-cabinet",
+    "name": "传统对门木柜",
+    "author": "Kirill Sannikov",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "url": "https://polyhaven.com/a/chinese_cabinet",
+    "sources": [
+      {
+        "label": "杭州场景与实物依据",
+        "url": "https://travel.hangzhou.com.cn/lyzx/content/2022-10/18/content_8377754_2.html"
+      },
+      {
+        "label": "授权原模",
+        "url": "https://polyhaven.com/a/chinese_cabinet"
+      }
+    ],
+    "origin": "derived"
+  },
+  {
+    "number": "PJ0043",
+    "id": "props-v4-chinese-chandelier",
+    "name": "木构悬吊宫灯",
+    "author": "Kirill Sannikov",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "url": "https://polyhaven.com/a/chinese_chandelier",
+    "origin": "collected"
+  },
+  {
+    "number": "PJ0044",
+    "id": "props-v4-chinese-console-table",
+    "name": "木作长条案",
+    "author": "Kirill Sannikov",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "url": "https://polyhaven.com/a/chinese_console_table",
+    "origin": "collected"
+  },
+  {
+    "number": "PJ0045",
+    "id": "props-v4-chinese-stool",
+    "name": "木作小方凳",
+    "author": "Kirill Sannikov",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "url": "https://polyhaven.com/a/chinese_stool",
+    "origin": "collected"
+  },
+  {
+    "number": "PJ0046",
+    "id": "props-v4-chinese-tea-table",
+    "name": "中式茶几",
+    "author": "Kirill Sannikov",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "url": "https://polyhaven.com/a/chinese_tea_table",
+    "sources": [
+      {
+        "label": "杭州场景与实物依据",
+        "url": "https://hznews.hangzhou.com.cn/chengshi/content/2014-04/02/content_5225959_0.htm"
+      },
+      {
+        "label": "授权原模",
+        "url": "https://polyhaven.com/a/chinese_tea_table"
+      }
+    ],
+    "origin": "derived"
+  },
+  {
+    "number": "PJ0047",
+    "id": "props-v4-spinning-wheel-01",
+    "name": "木制纺车",
+    "author": "Sofia Pahaoja",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "url": "https://polyhaven.com/a/spinning_wheel_01",
+    "origin": "collected"
+  },
+  {
+    "number": "PJ0048",
+    "id": "props-v4-wooden-bucket-01",
+    "name": "箍木提水桶",
+    "author": "James Ray Cock",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "url": "https://polyhaven.com/a/wooden_bucket_01",
+    "origin": "collected"
+  },
+  {
+    "number": "PJ0049",
+    "id": "props-v4-wooden-ladder",
+    "name": "木作人字梯",
+    "author": "Miroslav Turura",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "url": "https://polyhaven.com/a/wooden_ladder",
+    "origin": "collected"
+  },
+  {
+    "number": "PJ0050",
+    "id": "props-v4-garden-sprinkler-01",
+    "name": "花圃喷洒器",
+    "author": "Amal Kumar",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "url": "https://polyhaven.com/a/garden_sprinkler_01",
+    "origin": "collected"
+  },
+  {
+    "number": "PJ0051",
+    "id": "props-v4-rubber-boots",
+    "name": "雨天高筒胶靴",
+    "author": "L",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "url": "https://polyhaven.com/a/rubber_boots",
+    "origin": "collected"
+  },
+  {
+    "number": "PJ0052",
+    "id": "props-v4-garden-gloves-01",
+    "name": "园艺工作手套",
+    "author": "Satyaki Mandal",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "url": "https://polyhaven.com/a/garden_gloves_01",
+    "origin": "collected"
+  },
+  {
+    "number": "PJ0053",
+    "id": "props-v4-rusted-spade-01",
+    "name": "旧铁园艺锹",
+    "author": "Blemonade",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "url": "https://polyhaven.com/a/rusted_spade_01",
+    "origin": "collected"
+  },
+  {
+    "number": "PJ0054",
+    "id": "props-v4-trowel-01",
+    "name": "苗圃手铲",
+    "author": "Satyaki Mandal",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "url": "https://polyhaven.com/a/trowel_01",
+    "origin": "collected"
+  },
+  {
+    "number": "PJ0055",
+    "id": "props-v4-wheelchair-01",
+    "name": "游园借用轮椅",
+    "author": "Garreth Dean",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "url": "https://polyhaven.com/a/wheelchair_01",
+    "sources": [
+      {
+        "label": "原作与模型作者",
+        "url": "https://polyhaven.com/a/wheelchair_01"
+      },
+      {
+        "label": "杭州场景依据",
+        "url": "https://hznews.hangzhou.com.cn/chengshi/content/2023-10/26/content_8634006.htm"
+      }
+    ],
+    "origin": "derived"
+  },
+  {
+    "number": "PJ0056",
+    "id": "props-v4-lifebuoy",
+    "name": "河岸救生圈",
+    "author": "Hank Kaamura",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "url": "https://polyhaven.com/a/lifebuoy",
+    "sources": [
+      {
+        "label": "原作与模型作者",
+        "url": "https://polyhaven.com/a/lifebuoy"
+      },
+      {
+        "label": "杭州场景依据",
+        "url": "https://ori.hangzhou.com.cn/ornews/content/2026-10/13/content_9336559.htm"
+      }
+    ],
+    "origin": "derived"
+  },
+  {
+    "number": "PJ0057",
+    "id": "props-v4-life-jacket",
+    "name": "游船救生衣",
+    "author": "PierreB3D",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "url": "https://polyhaven.com/a/life_jacket",
+    "sources": [
+      {
+        "label": "原作与模型作者",
+        "url": "https://polyhaven.com/a/life_jacket"
+      },
+      {
+        "label": "杭州场景依据",
+        "url": "https://mdaily.hangzhou.com.cn/dskb/2026/06/16/article_detail_2_20260616A163.html"
+      }
+    ],
+    "origin": "derived"
+  },
+  {
+    "number": "PJ0058",
+    "id": "props-v4-seadogs-compass",
+    "name": "航海罗盘陈列件",
+    "author": "Benny Weimer",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "url": "https://polyhaven.com/a/seadogs_compass",
+    "origin": "collected"
+  },
+  {
+    "number": "PJ0059",
+    "id": "props-v4-exterior-aircon-unit",
+    "name": "店铺空调室外机",
+    "author": "Monsta3D",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "url": "https://polyhaven.com/a/exterior_aircon_unit",
+    "origin": "collected"
+  },
+  {
+    "number": "PJ0060",
+    "id": "props-v4-ceiling-fan",
+    "name": "茶馆吊扇",
+    "author": "Ulan Cabanilla",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "url": "https://polyhaven.com/a/ceiling_fan",
+    "origin": "collected"
+  },
+  {
+    "number": "PJ0061",
+    "id": "props-v4-security-light",
+    "name": "入口安防照明灯",
+    "author": "Maximilian Schuster",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "url": "https://polyhaven.com/a/security_light",
+    "origin": "collected"
+  },
+  {
+    "number": "PJ0062",
+    "id": "props-v4-gate-latch-01",
+    "name": "庭门金属门闩",
+    "author": "Desktoy",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "url": "https://polyhaven.com/a/gate_latch_01",
+    "origin": "collected"
+  },
+  {
+    "number": "PJ0063",
+    "id": "props-v4-wooden-lantern-01",
+    "name": "木框手提灯",
+    "author": "James Ray Cock",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "url": "https://polyhaven.com/a/wooden_lantern_01",
+    "origin": "collected"
+  },
+  {
+    "number": "PJ0064",
+    "id": "props-v4-dustpan",
+    "name": "保洁簸箕",
+    "author": "Balen",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "url": "https://polyhaven.com/a/dustpan",
+    "origin": "collected"
+  },
+  {
+    "number": "PJ0065",
+    "id": "props-v4-plastic-broom",
+    "name": "保洁扫帚",
+    "author": "L",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "url": "https://polyhaven.com/a/plastic_broom",
+    "origin": "collected"
+  },
+  {
+    "number": "PJ0066",
+    "id": "props-v4-plastic-crate-01",
+    "name": "周转果蔬筐",
+    "author": "PierreB3D",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "url": "https://polyhaven.com/a/plastic_crate_01",
+    "origin": "collected"
+  },
+  {
+    "number": "PJ0067",
+    "id": "props-v4-wooden-crate-01",
+    "name": "板条木货箱",
+    "author": "James Ray Cock",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "url": "https://polyhaven.com/a/wooden_crate_01",
+    "origin": "collected"
+  },
+  {
+    "number": "PJ0068",
+    "id": "props-v4-cement-bag",
+    "name": "修缮水泥袋",
+    "author": "PierreB3D",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "url": "https://polyhaven.com/a/cement_bag",
+    "origin": "collected"
+  },
+  {
+    "number": "PJ0069",
+    "id": "props-v4-ladder-sectioned-01",
+    "name": "分节检修梯",
+    "author": "MP",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "url": "https://polyhaven.com/a/ladder_sectioned_01",
+    "origin": "collected"
+  },
+  {
+    "number": "PJ0070",
+    "id": "props-v4-metal-tool-chest",
+    "name": "翻盖修理工具柜",
+    "author": "Yann Kervran、John Hutcheson",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "url": "https://polyhaven.com/a/metal_tool_chest",
+    "origin": "collected"
+  },
+  {
+    "number": "PJ0071",
+    "id": "props-v4-portable-generator",
+    "name": "移动发电机",
+    "author": "James Ray Cock",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "url": "https://polyhaven.com/a/portable_generator",
+    "origin": "collected"
+  },
+  {
+    "number": "PJ0072",
+    "id": "props-v4-bench-vice-01",
+    "name": "钳工台虎钳",
+    "author": "Yann Kervran、Antanas Kep",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "url": "https://polyhaven.com/a/bench_vice_01",
+    "origin": "collected"
+  },
+  {
+    "number": "PJ0073",
+    "id": "props-v4-tool-cart",
+    "name": "带盘工具推车",
+    "author": "Savva Zakharov",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "url": "https://polyhaven.com/a/tool_cart",
+    "origin": "collected"
+  },
+  {
+    "number": "PJ0074",
+    "id": "props-v4-steel-frame-shelves-01",
+    "name": "库房钢架层板货架",
+    "author": "James Ray Cock",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "url": "https://polyhaven.com/a/steel_frame_shelves_01",
+    "origin": "collected"
+  },
+  {
+    "number": "PJ0075",
+    "id": "props-v4-metal-toolbox",
+    "name": "手提五金工具箱",
+    "author": "Mateusz Sadek",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "url": "https://polyhaven.com/a/metal_toolbox",
+    "origin": "collected"
+  },
+  {
+    "number": "PJ0076",
+    "id": "props-v4-tire-pump",
+    "name": "修车摊立式打气筒",
+    "author": "Garrison Gager",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "url": "https://polyhaven.com/a/tire_pump",
+    "origin": "collected"
+  },
+  {
+    "number": "PJ0077",
+    "id": "props-v4-hand-plane-no4",
+    "name": "木工手刨",
+    "author": "Satyaki Mandal",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "url": "https://polyhaven.com/a/hand_plane_no4",
+    "origin": "collected"
+  },
+  {
+    "number": "PJ0078",
+    "id": "props-v4-wooden-hammer-01",
+    "name": "木柄羊角锤",
+    "author": "James Ray Cock",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "url": "https://polyhaven.com/a/wooden_hammer_01",
+    "origin": "collected"
+  },
+  {
+    "number": "PJ0079",
+    "id": "props-v4-vintage-hand-drill",
+    "name": "手摇齿轮钻",
+    "author": "Yann Kervran、Benjamin McDonnell",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "url": "https://polyhaven.com/a/vintage_hand_drill",
+    "origin": "collected"
+  },
+  {
+    "number": "PJ0080",
+    "id": "props-v4-drill-press-01",
+    "name": "台式立钻",
+    "author": "Viktor",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "url": "https://polyhaven.com/a/drill_press_01",
+    "origin": "collected"
+  },
+  {
+    "number": "PJ0081",
+    "id": "props-v4-measuring-tape-01",
+    "name": "工匠卷尺",
+    "author": "Kuutti Siitonen",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "url": "https://polyhaven.com/a/measuring_tape_01",
+    "origin": "collected"
+  },
+  {
+    "number": "PJ0082",
+    "id": "props-v4-pipe-wrench",
+    "name": "管道维修钳",
+    "author": "Will Evarts",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "url": "https://polyhaven.com/a/pipe_wrench",
+    "origin": "collected"
+  },
+  {
+    "number": "PJ0083",
+    "id": "props-v4-folding-wooden-stool",
+    "name": "木制折叠凳",
+    "author": "Ulan Cabanilla",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "url": "https://polyhaven.com/a/folding_wooden_stool",
+    "origin": "collected"
+  },
+  {
+    "number": "PJ0084",
+    "id": "props-v4-vintage-electric-kettle",
+    "name": "旧式电水壶",
+    "author": "SV Garip",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "url": "https://polyhaven.com/a/vintage_electric_kettle",
+    "origin": "collected"
+  },
+  {
+    "number": "PJ0085",
+    "id": "props-v4-pot-enamel-01",
+    "name": "搪瓷炊锅",
+    "author": "Kuutti Siitonen",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "url": "https://polyhaven.com/a/pot_enamel_01",
+    "origin": "collected"
+  },
+  {
+    "number": "PJ0086",
+    "id": "props-v4-wooden-cutting-board",
+    "name": "市集木砧板",
+    "author": "Kuutti Siitonen",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "url": "https://polyhaven.com/a/wooden_cutting_board",
+    "origin": "collected"
+  },
+  {
+    "number": "PJ0087",
+    "id": "props-v4-wooden-spoon",
+    "name": "木制长柄匙",
+    "author": "Ronnie Barter",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "url": "https://polyhaven.com/a/wooden_spoon",
+    "origin": "collected"
+  },
+  {
+    "number": "PJ0088",
+    "id": "props-v4-modified-thermos",
+    "name": "摊主随身保温壶",
+    "author": "Alex Weber",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "url": "https://polyhaven.com/a/modified_thermos",
+    "origin": "collected"
+  },
+  {
+    "number": "PJ0089",
+    "id": "props-v4-cashregister-01",
+    "name": "老式机械收银机",
+    "author": "Joe Seabuhr",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "url": "https://polyhaven.com/a/CashRegister_01",
+    "origin": "collected"
+  },
+  {
+    "number": "PJ0090",
+    "id": "props-v4-classic-laptop",
+    "name": "旧式便携电脑",
+    "author": "Arrangemonk",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "url": "https://polyhaven.com/a/classic_laptop",
+    "origin": "collected"
+  },
+  {
+    "number": "PJ0091",
+    "id": "props-v4-boombox",
+    "name": "手提双喇叭录音机",
+    "author": "Thomas Paul Mouilleron",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "url": "https://polyhaven.com/a/boombox",
+    "origin": "collected"
+  },
+  {
+    "number": "PJ0092",
+    "id": "props-v4-vintage-suitcase",
+    "name": "旅行旧皮箱",
+    "author": "Maximilian Schuster",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "url": "https://polyhaven.com/a/vintage_suitcase",
+    "origin": "collected"
+  },
+  {
+    "number": "PJ0093",
+    "id": "props-v4-mantel-clock-01",
+    "name": "柜上座钟",
+    "author": "Yann Kervran、Rico Cilliers",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "url": "https://polyhaven.com/a/mantel_clock_01",
+    "origin": "collected"
+  },
+  {
+    "number": "PJ0094",
+    "id": "props-v4-chess-set",
+    "name": "桌面国际象棋",
+    "author": "Riley Queen",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "url": "https://polyhaven.com/a/chess_set",
+    "origin": "collected"
+  },
+  {
+    "number": "PJ0095",
+    "id": "props-v4-vintage-microscope",
+    "name": "展柜光学显微镜",
+    "author": "Luis José Fernández Rodríguez",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "url": "https://polyhaven.com/a/vintage_microscope",
+    "origin": "collected"
+  },
+  {
+    "number": "PJ0096",
+    "id": "props-v4-plastic-monobloc-chair-01",
+    "name": "露天市集塑椅",
+    "author": "Kuutti Siitonen",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "url": "https://polyhaven.com/a/plastic_monobloc_chair_01",
+    "origin": "collected"
+  },
+  {
+    "number": "PJ0097",
+    "id": "props-v4-woodentable-01",
+    "name": "运河作坊工作桌",
+    "author": "Ethan Place",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "url": "https://polyhaven.com/a/WoodenTable_01",
+    "origin": "collected"
+  },
+  {
+    "number": "PJ0098",
+    "id": "props-v4-coffeecart-01",
+    "name": "流动咖啡摊车",
+    "author": "Joe Seabuhr",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "url": "https://polyhaven.com/a/CoffeeCart_01",
+    "origin": "collected"
+  },
+  {
+    "number": "PJ0099",
+    "id": "props-v4-wooden-picnic-table",
+    "name": "园区连座野餐桌",
+    "author": "Ulan Cabanilla",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "url": "https://polyhaven.com/a/wooden_picnic_table",
+    "origin": "collected"
+  },
+  {
+    "number": "PJ0100",
+    "id": "props-v4-outdoor-table-chair-set-01",
+    "name": "外摆桌椅组",
+    "author": "James Ray Cock",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "url": "https://polyhaven.com/a/outdoor_table_chair_set_01",
+    "origin": "collected"
+  },
+  {
+    "number": "PJ0101",
+    "id": "props-v4-wetfloorsign-01",
+    "name": "提拎式防滑提示墩",
+    "author": "Fran Calvente",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "url": "https://polyhaven.com/a/WetFloorSign_01",
+    "origin": "collected"
+  },
+  {
+    "number": "PJ0102",
+    "id": "props-v4-chinese-commode",
+    "name": "中式铜饰抽屉案",
+    "author": "Kirill Sannikov",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "url": "https://polyhaven.com/a/chinese_commode",
+    "origin": "collected"
+  },
+  {
+    "number": "PJ0103",
+    "id": "props-v4-security-camera-01",
+    "name": "檐下监控摄像机",
+    "author": "Alexander Otterbeck、Yann Kervran",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "url": "https://polyhaven.com/a/security_camera_01",
+    "origin": "derived"
+  },
+  {
+    "number": "PJ0104",
+    "id": "props-v4-retro-multimeter",
+    "name": "指针式万用表",
+    "author": "elli moeller",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "url": "https://polyhaven.com/a/retro_multimeter",
+    "origin": "derived"
+  },
+  {
+    "number": "PJ0105",
+    "id": "props-v4-filmstrip-projector-8mm",
+    "name": "小型胶片放映机",
+    "author": "PeterM",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "url": "https://polyhaven.com/a/filmstrip_projector_8mm",
+    "origin": "derived"
+  },
+  {
+    "number": "PJ0106",
+    "id": "props-v4-vintage-stapler",
+    "name": "旧式压杆订书机",
+    "author": "Mateusz Sadek",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "url": "https://polyhaven.com/a/vintage_stapler",
+    "origin": "derived"
+  },
+  {
+    "number": "PJ0107",
+    "id": "props-v4-magnifying-glass-01",
+    "name": "手持放大镜",
+    "author": "Nazar Borodavka",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "url": "https://polyhaven.com/a/magnifying_glass_01",
+    "origin": "derived"
+  },
+  {
+    "number": "PJ0108",
+    "id": "props-v4-projector-screen",
+    "name": "活动放映幕",
+    "author": "PeterM",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "url": "https://polyhaven.com/a/projector_screen",
+    "origin": "derived"
+  },
+  {
+    "number": "PJ0109",
+    "id": "props-v4-vintage-oil-lamp",
+    "name": "玻璃罩油灯",
+    "author": "Monsta3D",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "url": "https://polyhaven.com/a/vintage_oil_lamp",
+    "origin": "derived"
+  },
+  {
+    "number": "PJ0110",
+    "id": "props-proc-hz-bamboo-chahe",
+    "name": "龙井茶席剖竹赏茶荷",
+    "author": "代码生成世界 contributors",
+    "license": "MIT",
+    "licenseUrl": "https://opensource.org/license/mit",
+    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/7cf3d817aade6226809639ab26560f5d6f1f5bfb/source-props-c7a31e00761a52e63fd0.zip",
+    "sources": [
+      {
+        "label": "杭州茶器展示场景",
+        "url": "https://www.hzxcw.gov.cn/content_16465.html"
+      },
+      {
+        "label": "茶荷盛茶与赏茶功能",
+        "url": "https://www.bj.icbc.com.cn/SiteCollectionDocuments/ICBC/Resources/ICBC/licai/download/2013/ruiyiPJNo15dianziban.pdf#page=15"
+      }
+    ],
+    "origin": "generated"
+  },
+  {
+    "number": "PJ0111",
+    "id": "props-v4-barber-chair",
+    "name": "街巷理发店老式理发椅",
+    "author": "Fernando Quinn",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "url": "https://polyhaven.com/a/BarberShopChair_01",
+    "sources": [
+      {
+        "label": "授权原模",
+        "url": "https://polyhaven.com/a/BarberShopChair_01"
+      },
+      {
+        "label": "杭州场景依据",
+        "url": "https://hznews.hangzhou.com.cn/chengshi/content/2024-11/20/content_8815485.htm"
+      }
+    ],
+    "origin": "derived"
+  },
+  {
+    "number": "PJ0112",
+    "id": "props-v4-hand-megaphone",
+    "name": "景区手持扩音喇叭",
+    "author": "Ethan Simon-Law",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "url": "https://polyhaven.com/a/Megaphone_01",
+    "sources": [
+      {
+        "label": "授权原模",
+        "url": "https://polyhaven.com/a/Megaphone_01"
+      },
+      {
+        "label": "杭州场景依据",
+        "url": "https://www.hzzx.gov.cn/cshz/content/2025-02/05/content_8853462.htm"
+      }
+    ],
+    "origin": "derived"
+  },
+  {
+    "number": "PJ0113",
+    "id": "props-v4-wood-handsaw",
+    "name": "木工坊木柄板锯",
+    "author": "Konrad Szałankiewicz",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "url": "https://polyhaven.com/a/handsaw_wood",
+    "sources": [
+      {
+        "label": "授权原模",
+        "url": "https://polyhaven.com/a/handsaw_wood"
+      },
+      {
+        "label": "杭州场景依据",
+        "url": "https://hznews.hangzhou.com.cn/chengshi/content/2015-09/10/content_5915499_0.htm"
+      }
+    ],
+    "origin": "derived"
+  },
+  {
+    "number": "PJ0114",
+    "id": "props-v4-street-ukulele",
+    "name": "公园弹唱四弦尤克里里",
+    "author": "Joseph Burgan",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "url": "https://polyhaven.com/a/Ukulele_01",
+    "sources": [
+      {
+        "label": "授权原模",
+        "url": "https://polyhaven.com/a/Ukulele_01"
+      },
+      {
+        "label": "杭州场景依据",
+        "url": "https://zjnews.zjol.com.cn/zjnews/90zxw/202610/t20261013_31961258.shtml"
+      }
+    ],
+    "origin": "derived"
+  },
+  {
+    "number": "PJ0115",
+    "id": "props-v4-birding-binoculars",
+    "name": "湿地观鸟双筒望远镜",
+    "author": "Derek Wight",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "url": "https://polyhaven.com/a/binoculars",
+    "sources": [
+      {
+        "label": "授权原模",
+        "url": "https://polyhaven.com/a/binoculars"
+      },
+      {
+        "label": "杭州场景依据",
+        "url": "https://zj.people.com.cn/n2/2024/0601/c370990-40865214.html"
+      }
+    ],
+    "origin": "derived"
+  },
+  {
+    "number": "PJ0116",
+    "id": "props-v4-workshop-drill-press",
+    "name": "老工坊立柱台式钻床",
+    "author": "Harsh Vardhan Singh",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "url": "https://polyhaven.com/a/old_drill_press",
+    "sources": [
+      {
+        "label": "授权原模",
+        "url": "https://polyhaven.com/a/old_drill_press"
+      },
+      {
+        "label": "杭州场景依据",
+        "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3249/site/attach/0/3017714de2624a0cb915dcc323c6cfd7.pdf#page=89"
+      }
+    ],
+    "origin": "derived"
+  },
+  {
+    "number": "PJ0117",
+    "id": "props-proc-hz-harvest-basin",
+    "name": "杭州湿地采菱木盆",
+    "author": "代码生成世界 contributors",
+    "license": "MIT",
+    "licenseUrl": "https://opensource.org/license/mit",
+    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/b61b0e04126009d1cd3f959cc1a2c7239b3c3756/source-props-fd2054be84c5d7a8d70a.zip",
+    "sources": [
+      {
+        "label": "杭州场景与实物依据",
+        "url": "https://hznews.hangzhou.com.cn/chengshi/content/2025-08/08/content_9055908.htm"
+      },
+      {
+        "label": "西溪民俗文化展的菱桶记载",
+        "url": "https://ori.hangzhou.com.cn/ornews/content/2011-11/24/content_3971150.htm"
+      }
+    ],
+    "origin": "generated"
+  },
+  {
+    "number": "PJ0118",
+    "id": "props-proc-hz-bamboo-steamer",
+    "name": "杭式小笼竹蒸屉",
+    "author": "代码生成世界 contributors",
+    "license": "MIT",
+    "licenseUrl": "https://opensource.org/license/mit",
+    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/9205fe62f77e13623ac27e2697236d9163e958d1/source-props-58761c16106c51f63107.zip",
+    "sources": [
+      {
+        "label": "杭州现场报道",
+        "url": "https://jrsh.hangzhou.com.cn/content/2026-06/04/content_9234039.html"
+      },
+      {
+        "label": "实物照片所在原版页面",
+        "url": "https://qxb-pdf-osscache.qixin.com/AnBaseinfo/4db347bb5e4c47f83ec11aa08823cd1e.pdf#page=1"
+      },
+      {
+        "label": "当地场景与器物补证",
+        "url": "https://hznews.hangzhou.com.cn/chengshi/content/2022-03/09/content_8192733.htm"
+      }
+    ],
+    "origin": "generated"
+  },
+  {
+    "number": "PJ0119",
+    "id": "props-proc-hz-market-price-scale",
+    "name": "农贸摊位电子计价秤",
+    "author": "代码生成世界 contributors",
+    "license": "MIT",
+    "licenseUrl": "https://opensource.org/license/mit",
+    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/9205fe62f77e13623ac27e2697236d9163e958d1/source-props-7a218f5fc2a5c63076d4.zip",
+    "sources": [
+      {
+        "label": "杭州现场报道",
+        "url": "https://paper.people.com.cn/zgcsbwap/html/2024-11/04/content_26088960.htm"
+      },
+      {
+        "label": "实物照片所在原版页面",
+        "url": "https://paper.people.com.cn/zgcsb/images/2024-11/04/06/zgcsb2024110406.pdf#page=1"
+      },
+      {
+        "label": "当地场景与器物补证",
+        "url": "https://hwyst.hangzhou.com.cn/xwfb/content/2020-01/06/content_7655316.htm"
+      }
+    ],
+    "origin": "generated"
+  },
+  {
+    "number": "PJ0120",
+    "id": "props-proc-hz-park-table-tennis",
+    "name": "社区公园拱腿乒乓球台",
+    "author": "代码生成世界 contributors",
+    "license": "MIT",
+    "licenseUrl": "https://opensource.org/license/mit",
+    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/74581a389baf4ed11a7666d93de771f84c747f12/source-props-7f520beba7a79fa72a14.zip",
+    "sources": [
+      {
+        "label": "杭州使用场景资料",
+        "url": "https://zjtyol.zjol.com.cn/scjj/202304/t20230404_25597246.shtml?mode=m2pc"
+      },
+      {
+        "label": "实物照片所在原版页面",
+        "url": "https://xinyang.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/xinyang/rootfiles/2024/11/25/e1d801e8a9924cd4bbd5b5c5010ea6c5.pdf#page=116"
+      },
+      {
+        "label": "同类器材公开尺寸要求",
+        "url": "https://jiaozuo.zfcg.henan.gov.cn/cmsweb81e27e/jiaozuo/rootfiles/2025/10/16/c3703e616af14c5da18d8489733043fa.pdf#page=56"
+      }
+    ],
+    "origin": "generated"
+  },
+  {
+    "number": "PJ0121",
+    "id": "props-proc-hz-palm-wheels",
+    "name": "社区健身点双位太极揉推器",
+    "author": "代码生成世界 contributors",
+    "license": "MIT",
+    "licenseUrl": "https://opensource.org/license/mit",
+    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/74581a389baf4ed11a7666d93de771f84c747f12/source-props-9c08b439441e24d37c67.zip",
+    "sources": [
+      {
+        "label": "杭州使用场景资料",
+        "url": "https://health.hangzhou.com.cn/content/2026-01/12/content_9160580_0.htm"
+      },
+      {
+        "label": "实物照片所在原版页面",
+        "url": "https://xinyang.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/xinyang/rootfiles/2024/11/25/e1d801e8a9924cd4bbd5b5c5010ea6c5.pdf#page=93"
+      },
+      {
+        "label": "同类器材公开尺寸要求",
+        "url": "https://zhoukou.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/zhoukou/rootfiles/2023/12/04/123092c56ef54073b7bfb42d5d3919cd.pdf#page=31"
+      }
+    ],
+    "origin": "generated"
+  }
+]
