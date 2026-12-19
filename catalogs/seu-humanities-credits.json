@@ -1,0 +1,335 @@
+[
+  {
+    "id": "seu-humanities-ph11",
+    "file": "assets/seu-humanities/seu-humanities-ph11-8d0daecfd0c0a14e.glb",
+    "sha256": "8d0daecfd0c0a14ef12d7b13c7ab1a2a043960e064042e13a41add71890af6d2",
+    "name": "九格陈列架",
+    "author": "James Ray Cock",
+    "license": "CC0-1.0",
+    "url": "https://polyhaven.com/a/wooden_display_shelves_01"
+  },
+  {
+    "id": "seu-humanities-ph13",
+    "file": "assets/seu-humanities/seu-humanities-ph13-7d4f83713289ab2b.glb",
+    "sha256": "7d4f83713289ab2b8b2273152fb87fd4cea474c733ff972f9c4e794f19375080",
+    "name": "木壳皮面休闲椅",
+    "author": "Kuutti Siitonen",
+    "license": "CC0-1.0",
+    "url": "https://polyhaven.com/a/mid_century_lounge_chair"
+  },
+  {
+    "id": "seu-humanities-ph14",
+    "file": "assets/seu-humanities/seu-humanities-ph14-810675ae6dc5cc1f.glb",
+    "sha256": "810675ae6dc5cc1f4a3a358fd508a8975a78906c9f37587d79be62e7c741b82a",
+    "name": "拼木方茶几",
+    "author": "Amin",
+    "license": "CC0-1.0",
+    "url": "https://polyhaven.com/a/modern_coffee_table_02"
+  },
+  {
+    "id": "seu-humanities-ph16",
+    "file": "assets/seu-humanities/seu-humanities-ph16-d2e72f8d7b8372d9.glb",
+    "sha256": "d2e72f8d7b8372d97398a06347bb7098f3fdccf186be6b8388e37c07b04f6355",
+    "name": "陶盆观叶绿植",
+    "author": "Rico Cilliers",
+    "license": "CC0-1.0",
+    "url": "https://polyhaven.com/a/potted_plant_02"
+  },
+  {
+    "id": "seu-humanities-hs-d01",
+    "file": "assets/seu-humanities/seu-humanities-hs-d01-e6dbf28afb94223e.glb",
+    "sha256": "e6dbf28afb94223ec12705cbabc5b6e944c67a686d51c769f02345ee7fed7cb2",
+    "name": "弧背软包餐椅",
+    "author": "Nankong",
+    "license": "项目素材 · 保留权利",
+    "url": "https://dashizhihuan2018-source.github.io/seu-digital-twin/furniture/#HS-D01"
+  },
+  {
+    "id": "seu-humanities-hs-d02",
+    "file": "assets/seu-humanities/seu-humanities-hs-d02-a769d6c92ce7bce2.glb",
+    "sha256": "a769d6c92ce7bce27ee51f75eb35387be48efd0c6b5828d257a6c785131d2369",
+    "name": "双柱四人餐桌",
+    "author": "Nankong",
+    "license": "项目素材 · 保留权利",
+    "url": "https://dashizhihuan2018-source.github.io/seu-digital-twin/furniture/#HS-D02"
+  },
+  {
+    "id": "seu-humanities-hs-d03",
+    "file": "assets/seu-humanities/seu-humanities-hs-d03-fb39c92cceff132c.glb",
+    "sha256": "fb39c92cceff132c6bcd6d67877e0117b95cfa4caddce2101d618fe1aaedefa3",
+    "name": "三门三抽餐边柜",
+    "author": "Nankong",
+    "license": "项目素材 · 保留权利",
+    "url": "https://dashizhihuan2018-source.github.io/seu-digital-twin/furniture/#HS-D03"
+  },
+  {
+    "id": "seu-humanities-hs-t01",
+    "file": "assets/seu-humanities/seu-humanities-hs-t01-5c8baaa579f6a386.glb",
+    "sha256": "5c8baaa579f6a386f6b015a59b22d5fd400af20761eca75fa5ae672fcb5dd32e",
+    "name": "阶梯教室固定软座",
+    "author": "Nankong",
+    "license": "项目素材 · 保留权利",
+    "url": "https://dashizhihuan2018-source.github.io/seu-digital-twin/furniture/#HS-T01"
+  },
+  {
+    "id": "seu-humanities-hs-t02",
+    "file": "assets/seu-humanities/seu-humanities-hs-t02-7c14bab0c1846104.glb",
+    "sha256": "7c14bab0c1846104f2228879faa36eef4438a457e7c37df8e8984baef2cff787",
+    "name": "斜面演讲台",
+    "author": "Nankong",
+    "license": "项目素材 · 保留权利",
+    "url": "https://dashizhihuan2018-source.github.io/seu-digital-twin/furniture/#HS-T02"
+  },
+  {
+    "id": "seu-humanities-hs-t03",
+    "file": "assets/seu-humanities/seu-humanities-hs-t03-75a2773fabee5630.glb",
+    "sha256": "75a2773fabee563033bb5127503a9b5149515a4c414e7099817effba616250c4",
+    "name": "双位排桌",
+    "author": "Nankong",
+    "license": "项目素材 · 保留权利",
+    "url": "https://dashizhihuan2018-source.github.io/seu-digital-twin/furniture/#HS-T03"
+  },
+  {
+    "id": "seu-humanities-hs-h01",
+    "file": "assets/seu-humanities/seu-humanities-hs-h01-846995d96cb675dd.glb",
+    "sha256": "846995d96cb675ddcdca05835701e8154fe1bdeba4ea73481b5feabb64d6c9c0",
+    "name": "双人休闲沙发",
+    "author": "Nankong",
+    "license": "项目素材 · 保留权利",
+    "url": "https://dashizhihuan2018-source.github.io/seu-digital-twin/furniture/#HS-H01"
+  },
+  {
+    "id": "seu-humanities-hs-h02",
+    "file": "assets/seu-humanities/seu-humanities-hs-h02-be4602db362cc5c8.glb",
+    "sha256": "be4602db362cc5c8c8961eabc07bdcdf711ec828bac63f1deb2448c66cfa3043",
+    "name": "三足石面茶几",
+    "author": "Nankong",
+    "license": "项目素材 · 保留权利",
+    "url": "https://dashizhihuan2018-source.github.io/seu-digital-twin/furniture/#HS-H02"
+  },
+  {
+    "id": "seu-humanities-hs-h03",
+    "file": "assets/seu-humanities/seu-humanities-hs-h03-b0e0e998c3f157f0.glb",
+    "sha256": "b0e0e998c3f157f01bccf31a47ebb81e5eff176ba851afc9a0df71ebce15c976",
+    "name": "三段弧形软凳",
+    "author": "Nankong",
+    "license": "项目素材 · 保留权利",
+    "url": "https://dashizhihuan2018-source.github.io/seu-digital-twin/furniture/#HS-H03"
+  },
+  {
+    "id": "seu-humanities-hs-e01",
+    "file": "assets/seu-humanities/seu-humanities-hs-e01-6fd62dcce9e3c85f.glb",
+    "sha256": "6fd62dcce9e3c85f49fb6bd6b3f5b3f30436e89d8d3dacfab681b157aa2f9789",
+    "name": "九条板观展长凳",
+    "author": "Nankong",
+    "license": "项目素材 · 保留权利",
+    "url": "https://dashizhihuan2018-source.github.io/seu-digital-twin/furniture/#HS-E01"
+  },
+  {
+    "id": "seu-humanities-hs-e02",
+    "file": "assets/seu-humanities/seu-humanities-hs-e02-1a574c08e79ab893.glb",
+    "sha256": "1a574c08e79ab893a368e3b587f1b22afd2747c5b5b957949ed0dbb6b378d5c1",
+    "name": "高低接待台",
+    "author": "Nankong",
+    "license": "项目素材 · 保留权利",
+    "url": "https://dashizhihuan2018-source.github.io/seu-digital-twin/furniture/#HS-E02"
+  },
+  {
+    "id": "seu-humanities-hs-e03",
+    "file": "assets/seu-humanities/seu-humanities-hs-e03-7030128eaccdb1d4.glb",
+    "sha256": "7030128eaccdb1d41ffa66b4575525026d07a284f5e7b7e901df28d2b0fe62ab",
+    "name": "四层折页资料架",
+    "author": "Nankong",
+    "license": "项目素材 · 保留权利",
+    "url": "https://dashizhihuan2018-source.github.io/seu-digital-twin/furniture/#HS-E03"
+  },
+  {
+    "id": "seu-humanities-hs-c01",
+    "file": "assets/seu-humanities/seu-humanities-hs-c01-48428ad959023f1f.glb",
+    "sha256": "48428ad959023f1f5fc8b54f94324ceffd9e307d6b9c371ccc2a590a841d1334",
+    "name": "单柱咖啡圆桌",
+    "author": "Nankong",
+    "license": "项目素材 · 保留权利",
+    "url": "https://dashizhihuan2018-source.github.io/seu-digital-twin/furniture/#HS-C01"
+  },
+  {
+    "id": "seu-humanities-hs-b01",
+    "file": "assets/seu-humanities/seu-humanities-hs-b01-0fbb2606ab7770a0.glb",
+    "sha256": "0fbb2606ab7770a019e443e69dd0106e263c21fc4df09c41c2487a21bca621d4",
+    "name": "四层斜板图书陈列架",
+    "author": "Nankong",
+    "license": "项目素材 · 保留权利",
+    "url": "https://dashizhihuan2018-source.github.io/seu-digital-twin/furniture/#HS-B01"
+  },
+  {
+    "id": "seu-humanities-ex01",
+    "file": "assets/seu-humanities/seu-humanities-ex01-f2b27d2501b2f78a.glb",
+    "sha256": "f2b27d2501b2f78afa937e3c2fc1fc31775ae112fd74abddf8f986f313f27236",
+    "name": "双开门平展柜",
+    "author": "Nankong",
+    "license": "项目素材 · 保留权利",
+    "url": "https://dashizhihuan2018-source.github.io/seu-digital-twin/furniture/#EX01"
+  },
+  {
+    "id": "seu-humanities-ex02",
+    "file": "assets/seu-humanities/seu-humanities-ex02-d94b21ae52447067.glb",
+    "sha256": "d94b21ae52447067b60fb911529094acf35e45362bc5c219ee7955664c5cffbc",
+    "name": "三层独立展柜",
+    "author": "Nankong",
+    "license": "项目素材 · 保留权利",
+    "url": "https://dashizhihuan2018-source.github.io/seu-digital-twin/furniture/#EX02"
+  },
+  {
+    "id": "seu-humanities-ex03",
+    "file": "assets/seu-humanities/seu-humanities-ex03-fe73024284c69f09.glb",
+    "sha256": "fe73024284c69f09f0e7e82a96198734ab86314f38d910bc480ba818607cb937",
+    "name": "A3 斜面展签架",
+    "author": "Nankong",
+    "license": "项目素材 · 保留权利",
+    "url": "https://dashizhihuan2018-source.github.io/seu-digital-twin/furniture/#EX03"
+  },
+  {
+    "id": "seu-humanities-se01",
+    "file": "assets/seu-humanities/seu-humanities-se01-37999363a141d237.glb",
+    "sha256": "37999363a141d237f8c9c1630e455764836a27d2ccf744911d97fa14a9a7b919",
+    "name": "紫红提孔教学椅",
+    "author": "Nankong",
+    "license": "项目素材 · 保留权利",
+    "url": "https://jsgzb.seu.edu.cn/2025/1121/c24802a550006/page.htm"
+  },
+  {
+    "id": "seu-humanities-se02",
+    "file": "assets/seu-humanities/seu-humanities-se02-3aa4d1c807c69780.glb",
+    "sha256": "3aa4d1c807c69780f7c41681dcd06c4321ba82bb17ffa5e2e9856e07dfab3037",
+    "name": "浅木双人课桌",
+    "author": "Nankong",
+    "license": "项目素材 · 保留权利",
+    "url": "https://jsgzb.seu.edu.cn/2025/1121/c24802a550006/page.htm"
+  },
+  {
+    "id": "seu-humanities-se03",
+    "file": "assets/seu-humanities/seu-humanities-se03-0ffd444dcc9dbea4.glb",
+    "sha256": "0ffd444dcc9dbea4c2792d2d091f4d0b8d3c61f2da3722728ebe76b2b6b93f45",
+    "name": "白色多媒体讲台",
+    "author": "Nankong",
+    "license": "项目素材 · 保留权利",
+    "url": "https://jsgzb.seu.edu.cn/2025/1121/c24802a550006/page.htm"
+  },
+  {
+    "id": "seu-humanities-se04",
+    "file": "assets/seu-humanities/seu-humanities-se04-25838b4ec081ae7a.glb",
+    "sha256": "25838b4ec081ae7aa77eb9ef079a8155238d58ff812f15334cdf2a4d8ec44b35",
+    "name": "双层推拉绿板",
+    "author": "Nankong",
+    "license": "项目素材 · 保留权利",
+    "url": "https://jsgzb.seu.edu.cn/2025/1121/c24802a550006/page.htm"
+  },
+  {
+    "id": "seu-humanities-se05",
+    "file": "assets/seu-humanities/seu-humanities-se05-bf3d16743e65d22f.glb",
+    "sha256": "bf3d16743e65d22f11e2c12ef2896c9b7cc8de11bd569b75cbbda5a879c1a16a",
+    "name": "宽幅教学投影幕",
+    "author": "Nankong",
+    "license": "项目素材 · 保留权利",
+    "url": "https://jsgzb.seu.edu.cn/2025/1121/c24802a550006/page.htm"
+  },
+  {
+    "id": "seu-humanities-se06",
+    "file": "assets/seu-humanities/seu-humanities-se06-b0192a6ffda0efc3.glb",
+    "sha256": "b0192a6ffda0efc3d1c7232a012ad4324a1f48f8f8aedfa7efda83f2ccc2e5d0",
+    "name": "白色壁挂音箱",
+    "author": "Nankong",
+    "license": "项目素材 · 保留权利",
+    "url": "https://jsgzb.seu.edu.cn/2025/1121/c24802a550006/page.htm"
+  },
+  {
+    "id": "seu-humanities-se07",
+    "file": "assets/seu-humanities/seu-humanities-se07-d6b8c3f546d4990e.glb",
+    "sha256": "d6b8c3f546d4990e380647e3ecf0b401c145ae33a6d23420530e763d2b0b0d9c",
+    "name": "壁装录播摄像机",
+    "author": "Nankong",
+    "license": "项目素材 · 保留权利",
+    "url": "https://jsgzb.seu.edu.cn/2025/1121/c24802a550006/page.htm"
+  },
+  {
+    "id": "seu-humanities-se08",
+    "file": "assets/seu-humanities/seu-humanities-se08-4061158523ab0d4a.glb",
+    "sha256": "4061158523ab0d4abf4c9349adcdf7de5caead4ec12697662d10ca269f15c855",
+    "name": "双杆直线吊灯",
+    "author": "Nankong",
+    "license": "项目素材 · 保留权利",
+    "url": "https://jsgzb.seu.edu.cn/2025/1121/c24802a550006/page.htm"
+  },
+  {
+    "id": "seu-humanities-se09",
+    "file": "assets/seu-humanities/seu-humanities-se09-4d00e9761e6da7af.glb",
+    "sha256": "4d00e9761e6da7af35f13325a4bd9c3c440338bdf29b82f484c41d114411c4f4",
+    "name": "灰挡板移动培训桌",
+    "author": "Nankong",
+    "license": "项目素材 · 保留权利",
+    "url": "https://law.seu.edu.cn/2025/1022/c9375a542967/page.htm"
+  },
+  {
+    "id": "seu-humanities-se10",
+    "file": "assets/seu-humanities/seu-humanities-se10-54f12cf04994db01.glb",
+    "sha256": "54f12cf04994db01f0bc3a16646d9a873adbb0e3d715ca2d740a85f02b4b75cb",
+    "name": "白框交叉腿扶手椅",
+    "author": "Nankong",
+    "license": "项目素材 · 保留权利",
+    "url": "https://law.seu.edu.cn/2025/1022/c9375a542967/page.htm"
+  },
+  {
+    "id": "seu-humanities-se11",
+    "file": "assets/seu-humanities/seu-humanities-se11-dcd374a0d85a3b87.glb",
+    "sha256": "dcd374a0d85a3b87898bda7f2af4f3abc787d20c7f0283a17d35df6859fd53ae",
+    "name": "深木主席桌单元",
+    "author": "Nankong",
+    "license": "项目素材 · 保留权利",
+    "url": "https://law.seu.edu.cn/2025/1022/c9375a542967/page.htm"
+  },
+  {
+    "id": "seu-humanities-se12",
+    "file": "assets/seu-humanities/seu-humanities-se12-210ed5b2ffec1b6b.glb",
+    "sha256": "210ed5b2ffec1b6b288bc9cf372ab42640b588178289b9413ca8fb620360b0a4",
+    "name": "木框黑皮会议椅",
+    "author": "Nankong",
+    "license": "项目素材 · 保留权利",
+    "url": "https://law.seu.edu.cn/2025/1022/c9375a542967/page.htm"
+  },
+  {
+    "id": "seu-humanities-se13",
+    "file": "assets/seu-humanities/seu-humanities-se13-cce035b3b014cdb2.glb",
+    "sha256": "cce035b3b014cdb2bc0a701f50d9aefd148be78349a2064191853222ea24497d",
+    "name": "扁杆会议话筒",
+    "author": "Nankong",
+    "license": "项目素材 · 保留权利",
+    "url": "https://law.seu.edu.cn/2025/1022/c9375a542967/page.htm"
+  },
+  {
+    "id": "seu-humanities-se14",
+    "file": "assets/seu-humanities/seu-humanities-se14-bccd4156e0d8e8e6.glb",
+    "sha256": "bccd4156e0d8e8e6138db3b6d622ad4447bc6e99c2fcdac1b490a7ad7cf0bc58",
+    "name": "折面桌牌",
+    "author": "Nankong",
+    "license": "项目素材 · 保留权利",
+    "url": "https://law.seu.edu.cn/2025/1022/c9375a542967/page.htm"
+  },
+  {
+    "id": "seu-humanities-se15",
+    "file": "assets/seu-humanities/seu-humanities-se15-f8a57585ef5e38ca.glb",
+    "sha256": "f8a57585ef5e38cafe1bceade57ff3f85928c13b58636566a2d06ed429ac04e9",
+    "name": "主席台宽幅显示屏",
+    "author": "Nankong",
+    "license": "项目素材 · 保留权利",
+    "url": "https://law.seu.edu.cn/2025/1022/c9375a542967/page.htm"
+  },
+  {
+    "id": "seu-humanities-se16",
+    "file": "assets/seu-humanities/seu-humanities-se16-62de003ef8df390d.glb",
+    "sha256": "62de003ef8df390d06b5d632eb27174d8a65139095c33589d5d0c4178d9c583e",
+    "name": "木质双语演讲台",
+    "author": "Nankong",
+    "license": "项目素材 · 保留权利",
+    "url": "https://sfl.seu.edu.cn/2026/1130/c9826a591184/page.htm"
+  }
+]
